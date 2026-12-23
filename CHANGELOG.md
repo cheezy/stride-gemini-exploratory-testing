@@ -5,7 +5,9 @@ All notable changes to the Stride Exploratory Testing extension for Gemini CLI a
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.5.0] - 2026-12-23
+
+No edge case gets a charter any more, a port of the Claude Code plugin's W3346 (W3351).
 
 ### Changed
 
