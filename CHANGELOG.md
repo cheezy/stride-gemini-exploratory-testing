@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **The charter-generator gives no edge case a charter** (W3351, a port of the Claude Code plugin's W3346). Exploratory testing discovers the unknown; an edge case is a known boundary condition, and a unit test is where it belongs. Change mode used to charter each supplied edge case or name a unit test for it. It now charters what the change-risk lenses and the ordinary steps find, a `change-risk` charter always names its `lens`, and an edge case that asks for a session gets none.
+  - The chartering skill's change section is now *Chartering a change for what nobody knows yet*; its requirements source and its reframing advice leave out the edge cases of a code change. `README.md`, `GEMINI.md` and `/nightmare-headline`'s list of causes follow.
+  - `fixtures/example-charters.md` reworks its change-context example and adds *A change that matches no lens trigger*.
+  - `lib/test-structure.sh` and `lib/test-structure.ps1` check the rule and fail when the old one returns.
+
+### Removed
+
+- **The `edge_cases_covered` output field** (W3351). A caller that read it will no longer find it.
+
 ## [0.4.0] - 2026-11-18
 
 Ports the plugin side of the G503 batch from the Claude Code original (W2578 to W2581) into this extension, in this edition's own wording. The heuristics skill gains twelve change-risk lenses. The oracles skill and the explorer card gain two oracles. `/explore` reads a project environment file, `.exploratory.md`, and the explorer gains an optional probe harness that runs scratch probe files under the project's own test framework. The charter-generator can charter a code change from its edge cases.
